@@ -1,4 +1,1 @@
-aiogram>=3.0
-aiohttp
-aiofiles
-Pillow
+-r ../requirements.txt

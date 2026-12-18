@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+history.json
+history.json.tmp
+ids.json
+images/
+videos/
+documents/
+stickers/
+data/
+*.log
+__pycache__/
+*.py[cod]
+.venv/
+venv/
